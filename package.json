@@ -1,6 +1,6 @@
 {
   "name": "frau-jwt",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "description": "Utility to get a JWT from a FRA",
   "type": "module",
   "main": "src/index.js",
